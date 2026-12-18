@@ -1,0 +1,38 @@
+    .container {
+      border: 1px solid #1f2d4d;
+      padding: 8px;
+      margin: 10px;
+      min-height: 160px;
+    }
+
+    .header {
+      background-color: #d3d3d3;
+      text-align: center;
+      padding: 25px 0;
+      font-size: 20px;
+    }
+
+    .header span {
+      color: red;
+    }
+
+    .nav {
+      margin-top: 10px;
+    }
+
+    .nav a {
+      display: inline-block;
+      padding: 12px 8px;
+      margin: 4px 8px 4px 0;
+      text-decoration: none;
+      color: #222;
+      font-size: 20px;
+    }
+
+    .nav1 a {
+      background-color: #a7c7e7;
+    }
+
+    .nav2 a {
+      background-color: #77dd77;
+    }
