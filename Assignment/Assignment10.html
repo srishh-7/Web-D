@@ -3,32 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Assignment 10 - Multimedia</title>
+  <title>Experiment 10 Extended - Hamburger Navbar</title>
   <style>
-    body { font-family: Arial, sans-serif; margin: 20px; }
-    h2 { margin-top: 30px; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    .navbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #222;
+    }
+    .navbar a { color: white; text-decoration: none; }
+    .logo { color: white; font-size: 1.4rem; font-weight: bold; padding: 1rem; }
+    #toggle { display: none; }
+    .hamburger { color: white; font-size: 1.8rem; cursor: pointer; }
+    .actions { display: flex; gap: 1rem; padding: 1rem; font-weight: bold; }
+    .menu {
+      display: none;
+      order: 1;               
+      width: 100%;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.2rem;
+      padding: 1.2rem;
+      list-style: none;
+      background-color: #333;
+    }
+    #toggle:checked ~ .menu { display: flex; }
+    @media (min-width: 768px) {
+      .hamburger { display: none; }
+      .menu, #toggle:checked ~ .menu {
+        display: flex;
+        order: 0;
+        width: auto;
+        flex-direction: row;
+        background-color: transparent;
+      }
+    }
   </style>
 </head>
 <body>
-  <h1>Multimedia Page</h1>
-
-  <h2>1. Image</h2>
-  <img src="img_college.jpg"
-       alt="College campus" width="300" title="Sample image">
-
-  <h2>Video</h2>
-  <video width="400" controls>
-    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
-
-  <h2>Audio</h2>
-  <audio controls>
-    <source src="audio.mp3" type="audio/mpeg">
-    Your browser doesn't support the audio tag.
-  </audio>
-
-  <h2> YouTube Video</h2>
-  <iframe width="560" height="315" src="https://www.youtube.com/embed/go-j1EpaGVo?si=ZI-Zigl1UVni9SAy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <nav class="navbar">
+    <div class="logo">ShopEase</div>
+    <input type="checkbox" id="toggle">
+    <label for="toggle" class="hamburger">&#9776;</label>
+    <ul class="menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Deals</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="actions">
+      <a href="#">Cart &#128722;</a>
+      <a href="#">Login</a>
+    </div>
+  </nav>
+  <h2>Welcome to ShopEase!</h2>
+  <p>Your one-stop destination for all shopping needs.</p>
 </body>
 </html>
